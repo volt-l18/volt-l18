@@ -9,7 +9,6 @@
 </p>
 -->
 
-[![roadmap.sh](https://roadmap.sh/card/tall/678526c37dbe4fb02638d923?variant=dark)](https://roadmap.sh)
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Volt_L18?theme=catppuccinMocha&font=Baloo%20Paaji%202&ext=heatmap)
 
 ##
