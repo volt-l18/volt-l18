@@ -1,6 +1,15 @@
 <h1>HELLO HOOMANS</h1>
-<img src = "https://komarev.com/ghpvc/?username=volt-l18" />
-<img align="right" src = "https://media.tenor.com/gXwFEYckWzUAAAAi/anime.gif" width="150" height="160"/></br>
+<img 
+  src = "https://komarev.com/ghpvc/?username=volt-l18" 
+/>
+<div align="right">
+  <img src="https://media.tenor.com/gXwFEYckWzUAAAAi/anime.gif" width="190" height="160" />
+  <br />
+  <a href="https://last.fm/user/Volt_l18">
+    <img src="https://lastfm-profile-readme.vercel.app/api/Volt_l18?isRounded=true&color=151B23&textColor=D8D8D8" width="25%">
+  </a>
+</div>
+</br>
 
 <!--
 <p>
