@@ -1,6 +1,6 @@
-<img src="https://media.tenor.com/gXwFEYckWzUAAAAi/anime.gif" width="160" align="right" alt="anime gif" />
-
 <h1>HELLO HOOMANS 👋</h1>
+
+<img src="https://media.tenor.com/gXwFEYckWzUAAAAi/anime.gif" width="160" align="right" alt="anime gif" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=volt-l18&style=flat-square&color=5865F2" alt="Profile views" />
